@@ -1,5 +1,4 @@
-# API Documentation
-
+| HTTP Method |          API Endpoint          |                            Function                            | Payload | Return Payload |
 |:-----------:|:------------------------------:|:--------------------------------------------------------------:|:-------:|:--------------:|
 |     GET     |      /api/baseportfolios/      |         Returns all portfolios that the client can get         |         |                |
 |     GET     |    /api/baseportfolios/<id>    |         Returns the baseportfolio specified by the <id>        |         |                |
@@ -26,4 +25,3 @@
 |     POST    |    /api/trades/<portfolioId>   |                 Add a new trade to a portfolio                 |         |                |
 |     PUT     | /api/trades/<portfolioId>/<id> |        Modify a current trade in the specified portfolio       |         |                |
 |    DELETE   | /api/trades/<portfolioId>/<id> |        Delete a current trade in the specified portfolio       |         |                |
-
